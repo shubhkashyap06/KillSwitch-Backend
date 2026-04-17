@@ -1,0 +1,20 @@
+# Node
+node_modules/
+dist/
+.next/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# Hardhat
+artifacts/
+cache/
+typechain/
+typechain-types/
+
+# MacOS
+.DS_Store
